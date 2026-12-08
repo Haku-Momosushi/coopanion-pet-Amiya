@@ -10,7 +10,7 @@
 
 **方式一：下载 Release 压缩包**
 
-1. 下载 `阿米娅-CooPanion-v1.0.0.zip`，解压后得到 `amiya` 文件夹。
+1. 下载 `Amiya-CooPanion-v1.0.0.zip`，解压后得到 `amiya` 文件夹。
 2. 把 `amiya` 文件夹放进
    `CooPanion\data\home\companion\data\figures\amiya\`。
 3. 重启 CooPanion（或在「装扮 → 形象」里重新选一次）。
