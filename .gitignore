@@ -1,0 +1,23 @@
+# 构建产物
+dist/
+*.zip
+*.rar
+
+# 分层源文件，不发布
+*.psd
+*.psb
+*.clip
+*.kra
+
+# CooPanion 本地状态
+session-*.jsonl
+config.json
+**/CONSTITUTION.before-*.md
+backup/
+chrome-prof*/
+
+# 临时文件
+*.log
+*.tmp
+Thumbs.db
+.DS_Store

@@ -1,0 +1,2225 @@
+{
+  "units": {
+    "S": 0.1364,
+    "X0": 1004.5,
+    "FEET": 2176
+  },
+  "view": [
+    0,
+    -40,
+    280,
+    280
+  ],
+  "pivots": {
+    "body": [
+      128,
+      256
+    ],
+    "waist": [
+      127.9318,
+      171.9776
+    ],
+    "neck": [
+      127.9318,
+      135.1496
+    ],
+    "head": [
+      127.9318,
+      135.1496
+    ],
+    "armNear": [
+      117.1562,
+      141.9696
+    ],
+    "armFar": [
+      138.9802,
+      141.9696
+    ],
+    "legBack": [
+      123.9762,
+      184.9356
+    ],
+    "legFront": [
+      137.6162,
+      183.5716
+    ],
+    "hairSway": [
+      127.9318,
+      135.1496
+    ],
+    "bangsSway": [
+      127.9318,
+      135.1496
+    ],
+    "skirt": [
+      127.9318,
+      177.4336
+    ],
+    "skirtSit": [
+      127.9318,
+      177.4336
+    ],
+    "headMid": [
+      127.9318,
+      135.1496
+    ],
+    "headBack": [
+      127.9318,
+      135.1496
+    ],
+    "headFront": [
+      127.9318,
+      135.1496
+    ],
+    "creases": [
+      127.9318,
+      93.8204
+    ],
+    "earL": [
+      118.111,
+      54.6736
+    ],
+    "earR": [
+      156.7122,
+      53.5824
+    ],
+    "browBend0": [
+      122.3394,
+      81.9536
+    ],
+    "browBend1": [
+      149.483,
+      81.9536
+    ]
+  },
+  "parts": [
+    {
+      "id": "hair_back",
+      "tex": "hair_back",
+      "box": [
+        70.5074,
+        38.7148,
+        108.7108,
+        88.9328
+      ],
+      "src_box": [
+        583,
+        583,
+        1380,
+        1235
+      ],
+      "z": 1.0,
+      "parent": "hairSway",
+      "grid": [
+        8,
+        12
+      ]
+    },
+    {
+      "id": "hair_back_braid_R",
+      "tex": "hair_back_braid_R",
+      "box": [
+        136.525,
+        89.8648,
+        33.6908,
+        104.0732
+      ],
+      "src_box": [
+        1067,
+        958,
+        1314,
+        1721
+      ],
+      "z": 1.05,
+      "parent": "hairSway",
+      "grid": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "hair_back_braid_L",
+      "tex": "hair_back_braid_L",
+      "box": [
+        66.961,
+        94.0932,
+        30.4172,
+        105.5736
+      ],
+      "src_box": [
+        557,
+        989,
+        780,
+        1763
+      ],
+      "z": 1.1,
+      "parent": "hairSway",
+      "grid": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "hair_back_strand",
+      "tex": "hair_back_strand",
+      "box": [
+        64.915,
+        75.952,
+        18.8232,
+        41.4656
+      ],
+      "src_box": [
+        542,
+        856,
+        680,
+        1160
+      ],
+      "z": 1.2,
+      "parent": "hairSway",
+      "grid": [
+        3,
+        10
+      ]
+    },
+    {
+      "id": "rabbitear_R",
+      "tex": "rabbitear_R",
+      "box": [
+        149.483,
+        -7.6612,
+        68.0636,
+        63.0168
+      ],
+      "src_box": [
+        1162,
+        243,
+        1661,
+        705
+      ],
+      "z": 1.3,
+      "parent": "earR",
+      "grid": [
+        3,
+        10
+      ]
+    },
+    {
+      "id": "leg_back",
+      "tex": "leg_back",
+      "box": [
+        106.3806,
+        185.3448,
+        25.916,
+        70.6552
+      ],
+      "src_box": [
+        846,
+        1658,
+        1036,
+        2176
+      ],
+      "z": 3.4,
+      "parent": "legBack",
+      "grid": [
+        3,
+        10
+      ]
+    },
+    {
+      "id": "leg_front",
+      "tex": "leg_front",
+      "box": [
+        128.8866,
+        183.5716,
+        25.3704,
+        69.0184
+      ],
+      "src_box": [
+        1011,
+        1645,
+        1197,
+        2151
+      ],
+      "z": 3.2,
+      "parent": "legFront",
+      "grid": [
+        3,
+        10
+      ]
+    },
+    {
+      "id": "coat_hem",
+      "tex": "coat_hem",
+      "box": [
+        79.919,
+        116.19,
+        98.208,
+        94.3888
+      ],
+      "src_box": [
+        652,
+        1151,
+        1372,
+        1843
+      ],
+      "z": 3.0,
+      "parent": "body",
+      "grid": [
+        8,
+        6
+      ]
+    },
+    {
+      "id": "coat_R",
+      "tex": "coat_R",
+      "box": [
+        134.8882,
+        124.5104,
+        43.3752,
+        64.5172
+      ],
+      "src_box": [
+        1055,
+        1212,
+        1373,
+        1685
+      ],
+      "z": 4.0,
+      "parent": "body",
+      "grid": [
+        6,
+        8
+      ]
+    },
+    {
+      "id": "coat_L",
+      "tex": "coat_L",
+      "box": [
+        71.4622,
+        124.5104,
+        72.292,
+        80.6124
+      ],
+      "src_box": [
+        590,
+        1212,
+        1120,
+        1803
+      ],
+      "z": 4.2,
+      "parent": "body",
+      "grid": [
+        6,
+        8
+      ]
+    },
+    {
+      "id": "body_stand",
+      "tex": "body_stand",
+      "box": [
+        108.1538,
+        145.3796,
+        63.2896,
+        56.3332
+      ],
+      "src_box": [
+        859,
+        1365,
+        1323,
+        1778
+      ],
+      "z": 5.0,
+      "parent": "body",
+      "grid": [
+        8,
+        8
+      ]
+    },
+    {
+      "id": "body_sit",
+      "tex": "body_sit",
+      "box": [
+        106.6534,
+        149.7444,
+        96.4348,
+        78.7028
+      ],
+      "src_box": [
+        848,
+        1397,
+        1555,
+        1974
+      ],
+      "z": 5.05,
+      "parent": "body",
+      "grid": [
+        8,
+        8
+      ]
+    },
+    {
+      "id": "collar",
+      "tex": "collar",
+      "box": [
+        117.8382,
+        126.9656,
+        35.0548,
+        32.4632
+      ],
+      "src_box": [
+        930,
+        1230,
+        1187,
+        1468
+      ],
+      "z": 6.0,
+      "parent": "body",
+      "grid": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "arm_far",
+      "tex": "arm_far",
+      "box": [
+        137.0706,
+        136.9228,
+        42.1476,
+        54.9692
+      ],
+      "src_box": [
+        1071,
+        1303,
+        1380,
+        1706
+      ],
+      "z": 2.8,
+      "parent": "armFar",
+      "grid": [
+        3,
+        6
+      ]
+    },
+    {
+      "id": "arm_near",
+      "tex": "arm_near",
+      "box": [
+        80.4646,
+        138.8324,
+        37.6464,
+        58.652
+      ],
+      "src_box": [
+        656,
+        1317,
+        932,
+        1747
+      ],
+      "z": 9.5,
+      "parent": "armNear",
+      "grid": [
+        3,
+        6
+      ]
+    },
+    {
+      "id": "face",
+      "tex": "face",
+      "box": [
+        85.6478,
+        54.6736,
+        84.7044,
+        77.3388
+      ],
+      "src_box": [
+        694,
+        700,
+        1315,
+        1267
+      ],
+      "z": 8.0,
+      "parent": "headMid",
+      "grid": [
+        6,
+        6
+      ]
+    },
+    {
+      "id": "sidelocks_R",
+      "tex": "sidelocks_R",
+      "box": [
+        144.1634,
+        103.6412,
+        37.7828,
+        79.2484
+      ],
+      "src_box": [
+        1123,
+        1059,
+        1400,
+        1640
+      ],
+      "z": 7.5,
+      "parent": "headMid",
+      "grid": [
+        4,
+        10
+      ]
+    },
+    {
+      "id": "sidelocks_L",
+      "tex": "sidelocks_L",
+      "box": [
+        92.195,
+        104.4596,
+        47.1944,
+        78.1572
+      ],
+      "src_box": [
+        742,
+        1065,
+        1088,
+        1638
+      ],
+      "z": 8.2,
+      "parent": "headMid",
+      "grid": [
+        4,
+        10
+      ]
+    },
+    {
+      "id": "bangs",
+      "tex": "bangs",
+      "box": [
+        99.9698,
+        45.1256,
+        76.1112,
+        60.698
+      ],
+      "src_box": [
+        799,
+        630,
+        1357,
+        1075
+      ],
+      "z": 8.5,
+      "parent": "bangsSway",
+      "grid": [
+        8,
+        10
+      ]
+    },
+    {
+      "id": "hair_R",
+      "tex": "hair_R",
+      "box": [
+        137.207,
+        41.9884,
+        50.7408,
+        84.9772
+      ],
+      "src_box": [
+        1072,
+        607,
+        1444,
+        1230
+      ],
+      "z": 8.6,
+      "parent": "headMid",
+      "grid": [
+        5,
+        10
+      ]
+    },
+    {
+      "id": "hair_L_2",
+      "tex": "hair_L_2",
+      "box": [
+        82.7834,
+        44.3072,
+        36.0096,
+        67.9272
+      ],
+      "src_box": [
+        673,
+        624,
+        937,
+        1122
+      ],
+      "z": 8.65,
+      "parent": "headMid",
+      "grid": [
+        4,
+        10
+      ]
+    },
+    {
+      "id": "rabbitear_L",
+      "tex": "rabbitear_L",
+      "box": [
+        102.6978,
+        -36.3052,
+        32.736,
+        93.434
+      ],
+      "src_box": [
+        819,
+        33,
+        1059,
+        718
+      ],
+      "z": 8.7,
+      "parent": "earL",
+      "grid": [
+        3,
+        10
+      ]
+    },
+    {
+      "id": "hair_L_1",
+      "tex": "hair_L_1",
+      "box": [
+        88.785,
+        43.7616,
+        48.5584,
+        85.1136
+      ],
+      "src_box": [
+        717,
+        620,
+        1073,
+        1244
+      ],
+      "z": 8.8,
+      "parent": "headFront",
+      "grid": [
+        5,
+        10
+      ]
+    },
+    {
+      "id": "eye_creases",
+      "tex": "eye_creases",
+      "box": [
+        120.157,
+        90.274,
+        39.1468,
+        7.0928
+      ],
+      "src_box": [
+        947,
+        961,
+        1234,
+        1013
+      ],
+      "z": 13.8,
+      "parent": "creases",
+      "grid": [
+        6,
+        2
+      ]
+    },
+    {
+      "id": "brow0",
+      "tex": "brow0",
+      "box": [
+        110.609,
+        79.7712,
+        19.5052,
+        6.82
+      ],
+      "src_box": [
+        877,
+        884,
+        1020,
+        934
+      ],
+      "z": 13.9,
+      "parent": "browBend0",
+      "grid": [
+        10,
+        2
+      ],
+      "alpha": 1.0
+    },
+    {
+      "id": "brow1",
+      "tex": "brow1",
+      "box": [
+        150.9834,
+        80.8624,
+        13.7764,
+        5.456
+      ],
+      "src_box": [
+        1173,
+        892,
+        1274,
+        932
+      ],
+      "z": 13.9,
+      "parent": "browBend1",
+      "grid": [
+        10,
+        2
+      ],
+      "alpha": 1.0
+    }
+  ],
+  "feat": {
+    "expr": {
+      "neutral": {
+        "mouth": {
+          "img": "feat/expr/neutral/mouth.png",
+          "box": [
+            1077,
+            1193,
+            1095,
+            1206
+          ]
+        },
+        "blush": [],
+        "eyes": {
+          "L": {
+            "ball": {
+              "img": "feat/expr/neutral/ball_L.png",
+              "box": [
+                854,
+                1002,
+                1017,
+                1157
+              ]
+            },
+            "iris": {
+              "img": "feat/expr/neutral/iris_L.png",
+              "box": [
+                896,
+                1000,
+                1010,
+                1161
+              ]
+            },
+            "slash": {
+              "img": "feat/expr/neutral/slash_L.png",
+              "box": [
+                818,
+                982,
+                1021,
+                1111
+              ]
+            }
+          },
+          "R": {
+            "ball": {
+              "img": "feat/expr/neutral/ball_R.png",
+              "box": [
+                1155,
+                1012,
+                1268,
+                1163
+              ]
+            },
+            "iris": {
+              "img": "feat/expr/neutral/iris_R.png",
+              "box": [
+                1164,
+                1012,
+                1243,
+                1160
+              ]
+            },
+            "slash": {
+              "img": "feat/expr/neutral/slash_R.png",
+              "box": [
+                1172,
+                995,
+                1302,
+                1107
+              ]
+            }
+          }
+        }
+      },
+      "think": {
+        "mouth": {
+          "img": "feat/expr/think/mouth.png",
+          "box": [
+            1077,
+            1193,
+            1095,
+            1206
+          ]
+        },
+        "blush": [],
+        "eyes": {
+          "L": {
+            "ball": {
+              "img": "feat/expr/think/ball_L.png",
+              "box": [
+                854,
+                1002,
+                1017,
+                1157
+              ]
+            },
+            "iris": {
+              "img": "feat/expr/think/iris_L.png",
+              "box": [
+                896,
+                1000,
+                1010,
+                1161
+              ]
+            },
+            "slash": {
+              "img": "feat/expr/think/slash_L.png",
+              "box": [
+                818,
+                982,
+                1021,
+                1111
+              ]
+            }
+          },
+          "R": {
+            "ball": {
+              "img": "feat/expr/think/ball_R.png",
+              "box": [
+                1155,
+                1012,
+                1268,
+                1163
+              ]
+            },
+            "iris": {
+              "img": "feat/expr/think/iris_R.png",
+              "box": [
+                1164,
+                1012,
+                1243,
+                1160
+              ]
+            },
+            "slash": {
+              "img": "feat/expr/think/slash_R.png",
+              "box": [
+                1172,
+                995,
+                1302,
+                1107
+              ]
+            }
+          }
+        }
+      },
+      "happy": {
+        "mouth": {
+          "img": "feat/expr/happy/mouth.png",
+          "box": [
+            1051,
+            1160,
+            1126,
+            1218
+          ]
+        },
+        "blush": [
+          {
+            "img": "feat/expr/happy/happy_blush2.png",
+            "box": [
+              852,
+              1104,
+              1277,
+              1246
+            ]
+          }
+        ],
+        "eyes": {
+          "L": {
+            "whole": {
+              "img": "feat/expr/happy/whole_L.png",
+              "box": [
+                840,
+                1033,
+                1282,
+                1163
+              ]
+            }
+          },
+          "R": {
+            "whole": {
+              "img": "feat/expr/happy/whole_R.png",
+              "box": [
+                1154,
+                1046,
+                1276,
+                1170
+              ]
+            }
+          }
+        }
+      },
+      "wink": {
+        "mouth": {
+          "img": "feat/expr/wink/mouth.png",
+          "box": [
+            1051,
+            1160,
+            1126,
+            1218
+          ]
+        },
+        "blush": [],
+        "eyes": {
+          "L": {
+            "ball": {
+              "img": "feat/expr/wink/ball_L.png",
+              "box": [
+                854,
+                1002,
+                1017,
+                1157
+              ]
+            },
+            "iris": {
+              "img": "feat/expr/wink/iris_L.png",
+              "box": [
+                896,
+                1000,
+                1010,
+                1161
+              ]
+            },
+            "slash": {
+              "img": "feat/expr/wink/slash_L.png",
+              "box": [
+                818,
+                982,
+                1021,
+                1111
+              ]
+            }
+          },
+          "R": {
+            "whole": {
+              "img": "feat/expr/wink/whole_R.png",
+              "box": [
+                1154,
+                1046,
+                1276,
+                1170
+              ]
+            }
+          }
+        }
+      },
+      "shy": {
+        "mouth": {
+          "img": "feat/expr/shy/mouth.png",
+          "box": [
+            1037,
+            1181,
+            1107,
+            1206
+          ]
+        },
+        "blush": [
+          {
+            "img": "feat/expr/shy/shy_blush2.png",
+            "box": [
+              852,
+              1104,
+              1277,
+              1246
+            ]
+          }
+        ],
+        "eyes": {
+          "L": {
+            "ball": {
+              "img": "feat/expr/shy/ball_L.png",
+              "box": [
+                854,
+                1002,
+                1017,
+                1157
+              ]
+            },
+            "iris": {
+              "img": "feat/expr/shy/iris_L.png",
+              "box": [
+                896,
+                1000,
+                1010,
+                1161
+              ]
+            },
+            "slash": {
+              "img": "feat/expr/shy/slash_L.png",
+              "box": [
+                818,
+                982,
+                1021,
+                1111
+              ]
+            }
+          },
+          "R": {
+            "ball": {
+              "img": "feat/expr/shy/ball_R.png",
+              "box": [
+                1155,
+                1012,
+                1268,
+                1163
+              ]
+            },
+            "iris": {
+              "img": "feat/expr/shy/iris_R.png",
+              "box": [
+                1164,
+                1012,
+                1243,
+                1160
+              ]
+            },
+            "slash": {
+              "img": "feat/expr/shy/slash_R.png",
+              "box": [
+                1172,
+                995,
+                1302,
+                1107
+              ]
+            }
+          }
+        }
+      },
+      "curious": {
+        "mouth": {
+          "img": "feat/expr/curious/mouth.png",
+          "box": [
+            1085,
+            1182,
+            1108,
+            1211
+          ]
+        },
+        "blush": [
+          {
+            "img": "feat/expr/curious/curiously_blush2.png",
+            "box": [
+              852,
+              1104,
+              1277,
+              1246
+            ]
+          }
+        ],
+        "eyes": {
+          "L": {
+            "ball": {
+              "img": "feat/expr/curious/ball_L.png",
+              "box": [
+                854,
+                1002,
+                1017,
+                1157
+              ]
+            },
+            "iris": {
+              "img": "feat/expr/curious/iris_L.png",
+              "box": [
+                896,
+                1000,
+                1010,
+                1161
+              ]
+            },
+            "slash": {
+              "img": "feat/expr/curious/slash_L.png",
+              "box": [
+                818,
+                982,
+                1021,
+                1111
+              ]
+            }
+          },
+          "R": {
+            "ball": {
+              "img": "feat/expr/curious/ball_R.png",
+              "box": [
+                1155,
+                1012,
+                1268,
+                1163
+              ]
+            },
+            "iris": {
+              "img": "feat/expr/curious/iris_R.png",
+              "box": [
+                1164,
+                1012,
+                1243,
+                1160
+              ]
+            },
+            "slash": {
+              "img": "feat/expr/curious/slash_R.png",
+              "box": [
+                1172,
+                995,
+                1302,
+                1107
+              ]
+            }
+          }
+        }
+      },
+      "drag": {
+        "mouth": {
+          "img": "feat/expr/drag/mouth.png",
+          "box": [
+            1039,
+            1181,
+            1110,
+            1206
+          ]
+        },
+        "blush": [],
+        "eyes": {
+          "L": {
+            "whole": {
+              "img": "feat/expr/drag/whole_L.png",
+              "box": [
+                873,
+                999,
+                1015,
+                1133
+              ]
+            }
+          },
+          "R": {
+            "whole": {
+              "img": "feat/expr/drag/whole_R.png",
+              "box": [
+                1153,
+                1028,
+                1269,
+                1162
+              ]
+            }
+          }
+        }
+      },
+      "confused": {
+        "mouth": {
+          "img": "feat/expr/confused/mouth.png",
+          "box": [
+            1054,
+            1182,
+            1106,
+            1201
+          ]
+        },
+        "blush": [],
+        "eyes": {
+          "L": {
+            "ball": {
+              "img": "feat/expr/confused/ball_L.png",
+              "box": [
+                854,
+                1002,
+                1017,
+                1157
+              ]
+            },
+            "iris": {
+              "img": "feat/expr/confused/iris_L.png",
+              "box": [
+                896,
+                1000,
+                1010,
+                1161
+              ]
+            },
+            "slash": {
+              "img": "feat/expr/confused/slash_L.png",
+              "box": [
+                818,
+                982,
+                1021,
+                1111
+              ]
+            }
+          },
+          "R": {
+            "ball": {
+              "img": "feat/expr/confused/ball_R.png",
+              "box": [
+                1155,
+                1012,
+                1268,
+                1163
+              ]
+            },
+            "iris": {
+              "img": "feat/expr/confused/iris_R.png",
+              "box": [
+                1164,
+                1012,
+                1243,
+                1160
+              ]
+            },
+            "slash": {
+              "img": "feat/expr/confused/slash_R.png",
+              "box": [
+                1172,
+                995,
+                1302,
+                1107
+              ]
+            }
+          }
+        }
+      },
+      "sleep": {
+        "mouth": {
+          "img": "feat/expr/sleep/mouth.png",
+          "box": [
+            1081,
+            1175,
+            1106,
+            1186
+          ]
+        },
+        "blush": [],
+        "eyes": {
+          "L": {
+            "whole": {
+              "img": "feat/expr/sleep/whole_L.png",
+              "box": [
+                851,
+                1051,
+                1024,
+                1107
+              ]
+            }
+          },
+          "R": {
+            "whole": {
+              "img": "feat/expr/sleep/whole_R.png",
+              "box": [
+                1154,
+                1075,
+                1282,
+                1128
+              ]
+            }
+          }
+        }
+      },
+      "cry": {
+        "mouth": {
+          "img": "feat/expr/cry/mouth.png",
+          "box": [
+            1072,
+            1154,
+            1127,
+            1220
+          ]
+        },
+        "blush": [],
+        "eyes": {
+          "L": {
+            "whole": {
+              "img": "feat/expr/cry/whole_L.png",
+              "box": [
+                851,
+                1051,
+                1024,
+                1107
+              ]
+            }
+          },
+          "R": {
+            "whole": {
+              "img": "feat/expr/cry/whole_R.png",
+              "box": [
+                1154,
+                1075,
+                1282,
+                1128
+              ]
+            }
+          }
+        }
+      },
+      "surprised": {
+        "mouth": {
+          "img": "feat/expr/surprised/mouth.png",
+          "box": [
+            1067,
+            1161,
+            1126,
+            1235
+          ]
+        },
+        "blush": [],
+        "eyes": {
+          "L": {
+            "ball": {
+              "img": "feat/expr/surprised/ball_L.png",
+              "box": [
+                849,
+                992,
+                1030,
+                1173
+              ]
+            },
+            "iris": {
+              "img": "feat/expr/surprised/iris_L.png",
+              "box": [
+                896,
+                1000,
+                1010,
+                1161
+              ]
+            },
+            "slash": {
+              "img": "feat/expr/surprised/slash_L.png",
+              "box": [
+                810,
+                971,
+                1029,
+                1124
+              ]
+            }
+          },
+          "R": {
+            "ball": {
+              "img": "feat/expr/surprised/ball_R.png",
+              "box": [
+                1162,
+                1001,
+                1277,
+                1178
+              ]
+            },
+            "iris": {
+              "img": "feat/expr/surprised/iris_R.png",
+              "box": [
+                1164,
+                1012,
+                1243,
+                1160
+              ]
+            },
+            "slash": {
+              "img": "feat/expr/surprised/slash_R.png",
+              "box": [
+                1168,
+                983,
+                1297,
+                1142
+              ]
+            }
+          }
+        }
+      },
+      "afraid": {
+        "mouth": {
+          "img": "feat/expr/afraid/mouth.png",
+          "box": [
+            1067,
+            1169,
+            1115,
+            1226
+          ]
+        },
+        "blush": [],
+        "eyes": {
+          "L": {
+            "ball": {
+              "img": "feat/expr/afraid/ball_L.png",
+              "box": [
+                849,
+                992,
+                1030,
+                1173
+              ]
+            },
+            "iris": {
+              "img": "feat/expr/afraid/iris_L.png",
+              "box": [
+                896,
+                1000,
+                1010,
+                1161
+              ]
+            },
+            "slash": {
+              "img": "feat/expr/afraid/slash_L.png",
+              "box": [
+                810,
+                971,
+                1029,
+                1124
+              ]
+            }
+          },
+          "R": {
+            "ball": {
+              "img": "feat/expr/afraid/ball_R.png",
+              "box": [
+                1162,
+                1001,
+                1277,
+                1178
+              ]
+            },
+            "iris": {
+              "img": "feat/expr/afraid/iris_R.png",
+              "box": [
+                1164,
+                1012,
+                1243,
+                1160
+              ]
+            },
+            "slash": {
+              "img": "feat/expr/afraid/slash_R.png",
+              "box": [
+                1168,
+                983,
+                1297,
+                1142
+              ]
+            }
+          }
+        }
+      },
+      "expect": {
+        "mouth": {
+          "img": "feat/expr/expect/mouth.png",
+          "box": [
+            1039,
+            1172,
+            1122,
+            1238
+          ]
+        },
+        "blush": [
+          {
+            "img": "feat/expr/expect/expect_blush2.png",
+            "box": [
+              852,
+              1104,
+              1277,
+              1246
+            ]
+          }
+        ],
+        "eyes": {
+          "L": {
+            "ball": {
+              "img": "feat/expr/expect/ball_L.png",
+              "box": [
+                849,
+                992,
+                1030,
+                1173
+              ]
+            },
+            "iris": {
+              "img": "feat/expr/expect/iris_L.png",
+              "box": [
+                896,
+                1000,
+                1010,
+                1161
+              ]
+            },
+            "slash": {
+              "img": "feat/expr/expect/slash_L.png",
+              "box": [
+                810,
+                971,
+                1029,
+                1124
+              ]
+            }
+          },
+          "R": {
+            "ball": {
+              "img": "feat/expr/expect/ball_R.png",
+              "box": [
+                1162,
+                1001,
+                1277,
+                1178
+              ]
+            },
+            "iris": {
+              "img": "feat/expr/expect/iris_R.png",
+              "box": [
+                1164,
+                1012,
+                1243,
+                1160
+              ]
+            },
+            "slash": {
+              "img": "feat/expr/expect/slash_R.png",
+              "box": [
+                1168,
+                983,
+                1297,
+                1142
+              ]
+            }
+          }
+        }
+      },
+      "love": {
+        "mouth": {
+          "img": "feat/expr/love/mouth.png",
+          "box": [
+            1046,
+            1171,
+            1126,
+            1227
+          ]
+        },
+        "blush": [
+          {
+            "img": "feat/expr/love/love_blush2.png",
+            "box": [
+              852,
+              1104,
+              1277,
+              1246
+            ]
+          },
+          {
+            "img": "feat/expr/love/love_blush1.png",
+            "box": [
+              891,
+              1153,
+              1249,
+              1194
+            ]
+          }
+        ],
+        "eyes": {
+          "L": {
+            "ball": {
+              "img": "feat/expr/love/ball_L.png",
+              "box": [
+                854,
+                1002,
+                1017,
+                1157
+              ]
+            },
+            "iris": {
+              "img": "feat/expr/love/iris_L.png",
+              "box": [
+                896,
+                1000,
+                1010,
+                1161
+              ]
+            },
+            "heart": {
+              "img": "feat/expr/love/heart_L.png",
+              "box": [
+                913,
+                1053,
+                999,
+                1140
+              ]
+            },
+            "slash": {
+              "img": "feat/expr/love/slash_L.png",
+              "box": [
+                818,
+                982,
+                1021,
+                1111
+              ]
+            }
+          },
+          "R": {
+            "ball": {
+              "img": "feat/expr/love/ball_R.png",
+              "box": [
+                1155,
+                1012,
+                1268,
+                1163
+              ]
+            },
+            "iris": {
+              "img": "feat/expr/love/iris_R.png",
+              "box": [
+                1164,
+                1012,
+                1243,
+                1160
+              ]
+            },
+            "heart": {
+              "img": "feat/expr/love/heart_R.png",
+              "box": [
+                1174,
+                1063,
+                1231,
+                1139
+              ]
+            },
+            "slash": {
+              "img": "feat/expr/love/slash_R.png",
+              "box": [
+                1172,
+                995,
+                1302,
+                1107
+              ]
+            }
+          }
+        }
+      },
+      "worried": {
+        "mouth": {
+          "img": "feat/expr/worried/mouth.png",
+          "box": [
+            1041,
+            1176,
+            1102,
+            1197
+          ]
+        },
+        "blush": [],
+        "eyes": {
+          "L": {
+            "ball": {
+              "img": "feat/expr/worried/ball_L.png",
+              "box": [
+                854,
+                1002,
+                1017,
+                1157
+              ]
+            },
+            "iris": {
+              "img": "feat/expr/worried/iris_L.png",
+              "box": [
+                896,
+                1000,
+                1010,
+                1161
+              ]
+            },
+            "slash": {
+              "img": "feat/expr/worried/slash_L.png",
+              "box": [
+                818,
+                988,
+                1022,
+                1111
+              ]
+            }
+          },
+          "R": {
+            "ball": {
+              "img": "feat/expr/worried/ball_R.png",
+              "box": [
+                1155,
+                1012,
+                1268,
+                1163
+              ]
+            },
+            "iris": {
+              "img": "feat/expr/worried/iris_R.png",
+              "box": [
+                1164,
+                1012,
+                1243,
+                1160
+              ]
+            },
+            "slash": {
+              "img": "feat/expr/worried/slash_R.png",
+              "box": [
+                1164,
+                1001,
+                1304,
+                1109
+              ]
+            }
+          }
+        }
+      },
+      "sad": {
+        "mouth": {
+          "img": "feat/expr/sad/mouth.png",
+          "box": [
+            1047,
+            1179,
+            1104,
+            1198
+          ]
+        },
+        "blush": [],
+        "eyes": {
+          "L": {
+            "ball": {
+              "img": "feat/expr/sad/ball_L.png",
+              "box": [
+                854,
+                1002,
+                1017,
+                1157
+              ]
+            },
+            "iris": {
+              "img": "feat/expr/sad/iris_L.png",
+              "box": [
+                896,
+                1000,
+                1010,
+                1161
+              ]
+            },
+            "slash": {
+              "img": "feat/expr/sad/slash_L.png",
+              "box": [
+                818,
+                991,
+                1022,
+                1111
+              ]
+            }
+          },
+          "R": {
+            "ball": {
+              "img": "feat/expr/sad/ball_R.png",
+              "box": [
+                1155,
+                1012,
+                1268,
+                1163
+              ]
+            },
+            "iris": {
+              "img": "feat/expr/sad/iris_R.png",
+              "box": [
+                1164,
+                1012,
+                1243,
+                1160
+              ]
+            },
+            "slash": {
+              "img": "feat/expr/sad/slash_R.png",
+              "box": [
+                1162,
+                1004,
+                1303,
+                1109
+              ]
+            }
+          }
+        }
+      },
+      "yandere": {
+        "mouth": {
+          "img": "feat/expr/yandere/mouth.png",
+          "box": [
+            1077,
+            1193,
+            1095,
+            1206
+          ]
+        },
+        "blush": [],
+        "eyes": {
+          "L": {
+            "ball": {
+              "img": "feat/expr/yandere/ball_L.png",
+              "box": [
+                854,
+                1002,
+                1017,
+                1157
+              ]
+            },
+            "iris": {
+              "img": "feat/expr/yandere/iris_L.png",
+              "box": [
+                896,
+                1000,
+                1010,
+                1161
+              ]
+            },
+            "slash": {
+              "img": "feat/expr/yandere/slash_L.png",
+              "box": [
+                818,
+                982,
+                1021,
+                1111
+              ]
+            }
+          },
+          "R": {
+            "ball": {
+              "img": "feat/expr/yandere/ball_R.png",
+              "box": [
+                1155,
+                1012,
+                1268,
+                1163
+              ]
+            },
+            "iris": {
+              "img": "feat/expr/yandere/iris_R.png",
+              "box": [
+                1164,
+                1012,
+                1243,
+                1160
+              ]
+            },
+            "slash": {
+              "img": "feat/expr/yandere/slash_R.png",
+              "box": [
+                1172,
+                995,
+                1302,
+                1107
+              ]
+            }
+          }
+        },
+        "shadow": {
+          "img": "feat/expr/yandere/shadow.png",
+          "box": [
+            822,
+            705,
+            1344,
+            1232
+          ]
+        }
+      },
+      "angry": {
+        "mouth": {
+          "img": "feat/expr/angry/mouth.png",
+          "box": [
+            1106,
+            1180,
+            1124,
+            1193
+          ]
+        },
+        "blush": [],
+        "eyes": {
+          "L": {
+            "ball": {
+              "img": "feat/expr/angry/ball_L.png",
+              "box": [
+                854,
+                1002,
+                1017,
+                1157
+              ]
+            },
+            "iris": {
+              "img": "feat/expr/angry/iris_L.png",
+              "box": [
+                896,
+                1013,
+                1010,
+                1161
+              ]
+            },
+            "slash": {
+              "img": "feat/expr/angry/slash_L.png",
+              "box": [
+                817,
+                999,
+                1022,
+                1110
+              ]
+            }
+          },
+          "R": {
+            "ball": {
+              "img": "feat/expr/angry/ball_R.png",
+              "box": [
+                1155,
+                1025,
+                1268,
+                1163
+              ]
+            },
+            "iris": {
+              "img": "feat/expr/angry/iris_R.png",
+              "box": [
+                1164,
+                1025,
+                1243,
+                1160
+              ]
+            },
+            "slash": {
+              "img": "feat/expr/angry/slash_R.png",
+              "box": [
+                1158,
+                1013,
+                1306,
+                1111
+              ]
+            }
+          }
+        }
+      },
+      "serious": {
+        "mouth": {
+          "img": "feat/expr/serious/mouth.png",
+          "box": [
+            1093,
+            1180,
+            1111,
+            1195
+          ]
+        },
+        "blush": [],
+        "eyes": {
+          "L": {
+            "ball": {
+              "img": "feat/expr/serious/ball_L.png",
+              "box": [
+                853,
+                1009,
+                1017,
+                1157
+              ]
+            },
+            "iris": {
+              "img": "feat/expr/serious/iris_L.png",
+              "box": [
+                896,
+                1020,
+                1010,
+                1161
+              ]
+            },
+            "slash": {
+              "img": "feat/expr/serious/slash_L.png",
+              "box": [
+                817,
+                1005,
+                1022,
+                1111
+              ]
+            }
+          },
+          "R": {
+            "ball": {
+              "img": "feat/expr/serious/ball_R.png",
+              "box": [
+                1155,
+                1030,
+                1268,
+                1163
+              ]
+            },
+            "iris": {
+              "img": "feat/expr/serious/iris_R.png",
+              "box": [
+                1164,
+                1030,
+                1243,
+                1160
+              ]
+            },
+            "slash": {
+              "img": "feat/expr/serious/slash_R.png",
+              "box": [
+                1158,
+                1020,
+                1306,
+                1114
+              ]
+            }
+          }
+        }
+      },
+      "proud": {
+        "mouth": {
+          "img": "feat/expr/proud/mouth.png",
+          "box": [
+            1082,
+            1180,
+            1123,
+            1192
+          ]
+        },
+        "blush": [],
+        "eyes": {
+          "L": {
+            "ball": {
+              "img": "feat/expr/proud/ball_L.png",
+              "box": [
+                855,
+                1007,
+                1018,
+                1134
+              ]
+            },
+            "iris": {
+              "img": "feat/expr/proud/iris_L.png",
+              "box": [
+                897,
+                1013,
+                1011,
+                1139
+              ]
+            },
+            "slash": {
+              "img": "feat/expr/proud/slash_L.png",
+              "box": [
+                819,
+                1004,
+                1022,
+                1093
+              ]
+            }
+          },
+          "R": {
+            "ball": {
+              "img": "feat/expr/proud/ball_R.png",
+              "box": [
+                1156,
+                1028,
+                1269,
+                1141
+              ]
+            },
+            "iris": {
+              "img": "feat/expr/proud/iris_R.png",
+              "box": [
+                1165,
+                1028,
+                1244,
+                1138
+              ]
+            },
+            "slash": {
+              "img": "feat/expr/proud/slash_R.png",
+              "box": [
+                1159,
+                1019,
+                1306,
+                1099
+              ]
+            }
+          }
+        }
+      },
+      "sleepy": {
+        "mouth": {
+          "img": "feat/expr/sleepy/mouth.png",
+          "box": [
+            1081,
+            1179,
+            1109,
+            1193
+          ]
+        },
+        "blush": [],
+        "eyes": {
+          "L": {
+            "ball": {
+              "img": "feat/expr/sleepy/ball_L.png",
+              "box": [
+                855,
+                1038,
+                1018,
+                1133
+              ]
+            },
+            "iris": {
+              "img": "feat/expr/sleepy/iris_L.png",
+              "box": [
+                896,
+                1038,
+                1011,
+                1136
+              ]
+            },
+            "slash": {
+              "img": "feat/expr/sleepy/slash_L.png",
+              "box": [
+                818,
+                1035,
+                1024,
+                1094
+              ]
+            }
+          },
+          "R": {
+            "ball": {
+              "img": "feat/expr/sleepy/ball_R.png",
+              "box": [
+                1156,
+                1053,
+                1269,
+                1135
+              ]
+            },
+            "iris": {
+              "img": "feat/expr/sleepy/iris_R.png",
+              "box": [
+                1165,
+                1058,
+                1244,
+                1137
+              ]
+            },
+            "slash": {
+              "img": "feat/expr/sleepy/slash_R.png",
+              "box": [
+                1155,
+                1051,
+                1309,
+                1106
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "schemes": [
+    {
+      "id": "amiya",
+      "brand": "Arknights",
+      "label": "阿米娅",
+      "accent": "#1D9BF0",
+      "ready": true
+    }
+  ],
+  "extent": [
+    64.9,
+    -36.3,
+    217.5,
+    256
+  ],
+  "hits": [
+    [
+      128,
+      180,
+      58
+    ],
+    [
+      128,
+      93,
+      46
+    ],
+    [
+      128,
+      -8,
+      30
+    ],
+    [
+      198,
+      10,
+      36
+    ],
+    [
+      166,
+      42,
+      30
+    ]
+  ],
+  "anchors": {
+    "gaze": [
+      127.9318,
+      93.2748
+    ],
+    "tear": [
+      118.5202,
+      111.9616
+    ],
+    "tears": [
+      [
+        118.5202,
+        111.9616
+      ],
+      [
+        156.0302,
+        111.9616
+      ]
+    ],
+    "z": [
+      200,
+      -18
+    ],
+    "hearts": [
+      96,
+      176,
+      58
+    ],
+    "mouth": [
+      138.9802,
+      122.8736
+    ],
+    "bubble": [
+      128,
+      -46
+    ]
+  },
+  "face": {
+    "x": 694,
+    "y": 700,
+    "w": 621,
+    "h": 567
+  },
+  "head": [
+    64.92,
+    -36.31,
+    217.55,
+    132.01
+  ],
+  "brows": [
+    {
+      "outer": [
+        883,
+        928
+      ],
+      "inner": [
+        1006,
+        900
+      ]
+    },
+    {
+      "outer": [
+        1268,
+        928
+      ],
+      "inner": [
+        1094,
+        900
+      ]
+    }
+  ],
+  "browSplit": 1050
+}
